@@ -1,4 +1,4 @@
-# SistemaCreditoFiado — Caderneta Segura (SAD de Crédito / Fiado)
+# Sistema de Credito Fiado 
 
 Trabalho desenvolvido para a disciplina de POO (Programação Orientada a Objetos) — Bacharelado em Sistemas de Informação, IFES Campus Cachoeiro de Itapemirim.
 

@@ -1,0 +1,33 @@
+[Número de registros]
+3
+[Registros]
+1
+1
+1
+2026-11-10
+2026-11-25
+2026-11-24
+280.0
+PAGA
+0
+Compra mensal de mercearia quitada antes do vencimento.
+2
+2
+2
+2026-11-15
+2026-12-15
+NULL
+150.0
+ABERTA
+0
+Primeira compra a prazo dentro do limite inicial de revisão.
+3
+3
+3
+2026-10-01
+2026-10-20
+2026-12-04
+320.0
+PAGA
+45
+Parcela antiga vencida há mais de 30 dias; gera bloqueio automático para novos créditos.

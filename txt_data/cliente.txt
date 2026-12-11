@@ -1,0 +1,33 @@
+[Número de registros]
+3
+[Registros]
+1
+Maria Silva (Perfil A - Antiga Adimplente)
+111.222.333-44
+(28) 99911-1001
+Rua da Praia, 120, Centro, Marataízes-ES
+60
+36
+2500.0
+CLT
+false
+2
+João Oliveira (Perfil B - Novo no Bairro)
+222.333.444-55
+(28) 99922-2002
+Av. Atlântica, 45, Barra de Itapemirim, Marataízes-ES
+4
+3
+1800.0
+Autônomo
+false
+3
+Carlos Souza (Perfil C - Alto Risco)
+333.444.555-66
+(28) 99933-3003
+Rua das Palmeiras, 88, Cidade Nova, Marataízes-ES
+24
+18
+1600.0
+Autônomo
+false

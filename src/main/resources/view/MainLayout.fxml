@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane fx:id="rootLayout" prefHeight="760.0" prefWidth="1260.0" stylesheets="@styles.css"
+            xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="creditofiado.view.fx.JavaFxApp">
+    <left>
+        <VBox prefWidth="250.0" styleClass="sidebar" BorderPane.alignment="CENTER">
+            <children>
+                <VBox spacing="3.0">
+                    <padding>
+                        <Insets bottom="10.0" left="4.0" right="4.0" top="0.0" />
+                    </padding>
+                    <children>
+                        <Label styleClass="brand-title" text="Caderneta Segura" />
+                        <Label styleClass="brand-subtitle" text="Controle de Fiado — Mercadinho" wrapText="true" />
+                    </children>
+                </VBox>
+                <Separator opacity="0.2" />
+                <Label style="-fx-text-fill: #64748b; -fx-font-size: 10.5px; -fx-font-weight: bold; -fx-padding: 6 0 2 8;"
+                       text="DIA A DIA NO CAIXA" />
+                <Button fx:id="btnBalcao" onAction="#abrirBalcao" styleClass="nav-button" text="Balcão (Vender Fiado)" />
+                <Button fx:id="btnCaderneta" onAction="#abrirCaderneta" styleClass="nav-button" text="Caderneta (A Receber)" />
+                <Button fx:id="btnClientes" onAction="#abrirClientes" styleClass="nav-button" text="Clientes" />
+                <Separator opacity="0.2">
+                    <VBox.margin>
+                        <Insets bottom="2.0" top="6.0" />
+                    </VBox.margin>
+                </Separator>
+                <Label style="-fx-text-fill: #64748b; -fx-font-size: 10.5px; -fx-font-weight: bold; -fx-padding: 6 0 2 8;"
+                       text="GERENCIAMENTO &amp; REGRAS" />
+                <Button fx:id="btnResumo" onAction="#abrirResumo" styleClass="nav-button" text="Resumo da Loja" />
+                <Button fx:id="btnAnalises" onAction="#abrirAnalises" styleClass="nav-button" text="Histórico de Análises" />
+                <Button fx:id="btnRegras" onAction="#abrirRegras" styleClass="nav-button" text="Regras da Loja" />
+                <Region VBox.vgrow="ALWAYS" />
+                <VBox spacing="4.0" styleClass="sidebar-footer">
+                    <children>
+                        <Label styleClass="sidebar-footer-title" text="Dados Salvos Automaticamente" />
+                        <Label styleClass="sidebar-footer-text" text="Arquivos de texto (txt_data/)&#10;Camada DAO + DaoFactory" wrapText="true" />
+                    </children>
+                </VBox>
+            </children>
+        </VBox>
+    </left>
+</BorderPane>

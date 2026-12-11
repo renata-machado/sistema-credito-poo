@@ -1,0 +1,55 @@
+[Número de registros]
+4
+[Registros]
+1
+1
+1
+2026-11-10
+9.5
+8.0
+9.0
+10.0
+910
+VERDE
+500.0
+APROVADO
+Cliente antiga, histórico excelente de pontualidade e sem restrições externas.
+2
+2
+1
+2026-11-15
+6.0
+7.0
+2.0
+8.0
+575
+AMARELO
+180.0
+APROVADO
+Cliente novo no bairro, sem restrição externa; aprovado limite inicial após revisão do gerente.
+3
+3
+1
+2026-11-20
+6.5
+9.5
+10.0
+8.5
+825
+VERMELHO
+0.0
+APROVADO_EXCECAO
+Cliente com dois atrasos superiores a 20 dias e restrição ativa no SPC/Serasa; venda apenas à vista.
+4
+3
+1
+2026-12-04
+7.0
+7.0
+6.0
+8.0
+695
+AMARELO
+160.0
+APROVADO
+k
